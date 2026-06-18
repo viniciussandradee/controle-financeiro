@@ -1,0 +1,39 @@
+# ==========================================================
+
+# Projeto Horizonte | Controle Financeiro
+
+# Arquivos ignorados pelo Git
+
+# ==========================================================
+
+# Ambiente virtual
+
+backend/.venv/
+
+# Cache do Python
+
+**pycache**/
+*.py[cod]
+
+# Cache de ferramentas
+
+.pytest_cache/
+.mypy_cache/
+
+# Configurações locais do VS Code
+
+.vscode/settings.json
+
+# Arquivos temporários
+
+*.log
+.DS_Store
+Thumbs.db
+.~lock*
+# Arquivos temporários do LibreOffice
+.~lock*
+
+# Documentação local
+backend/*.odt
+backend/*.pdf
+backend/*.docx
